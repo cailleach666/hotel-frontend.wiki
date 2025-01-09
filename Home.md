@@ -8,6 +8,7 @@ NB: Full page screenshot has a small error which doesn't capture the header corr
 * [Register](Register)
 * [Profile](Profile)
 * [Room booking](Room-booking)
+* [Room info](Room-info)
 * [Admin room](Admin-room)
 * [Admin client](Admin-client)
 * [Admin reservation](Admin-reservation)
